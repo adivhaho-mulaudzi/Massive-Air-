@@ -1,0 +1,1235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MASSIVE AIR | Premium Climate Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a4b8c;
+            --primary-light: #4a76b8;
+            --primary-lighter: #e8f0fe;
+            --accent: #ff9d00;
+            --accent-dark: #e68a00;
+            --light: #f8f9fa;
+            --dark: #2d3748;
+            --gray: #718096;
+            --light-gray: #e2e8f0;
+            --white: #ffffff;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Raleway', sans-serif;
+            color: var(--dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background-color: var(--white);
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background: var(--white);
+            color: var(--primary);
+            padding: 11px 0;
+            padding-top: 0px;
+            box-shadow: var(--shadow);
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+            transition: var(--transition);
+        }
+        
+     .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+    
+        header.scrolled {
+            padding: 2px 0;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+       .logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo-icon {
+  width: 300px;
+  height: 50px;
+}
+
+.logo-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+        
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 25px;
+        }
+        
+        nav ul li a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            position: relative;
+            font-size: 1rem;
+        }
+        
+        nav ul li a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            left: 0;
+            bottom: -5px;
+            transition: var(--transition);
+        }
+        
+        nav ul li a:hover {
+            color: var(--accent);
+        }
+        
+        nav ul li a:hover:after {
+            width: 100%;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(26, 75, 140, 0.85), rgba(26, 75, 140, 0.9)), url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1973&q=80') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            color: var(--white);
+            text-align: center;
+            position: relative;
+            padding-top: 170px;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .hero h2 {
+            font-size: 3.2rem;
+            margin-bottom: 20px;
+            animation: fadeInDown 1s ease;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            animation: fadeInUp 1s ease;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--white);
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+            animation: fadeIn 2s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1.1rem;
+        }
+        
+        .btn:hover {
+            background: var(--accent-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(230, 138, 0, 0.3);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--white);
+            margin-left: 15px;
+        }
+        
+        .btn-outline:hover {
+            background: var(--white);
+            color: var(--primary);
+        }
+        
+        /* Services Section */
+        .services {
+            padding: 100px 0;
+            background: var(--white);
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            width: 70px;
+            height: 4px;
+            background: var(--accent);
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+        
+        .section-title p {
+            color: var(--gray);
+            max-width: 700px;
+            margin: 25px auto 0;
+            font-size: 1.1rem;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background: var(--white);
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border-top: 5px solid var(--primary-light);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .service-icon {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+            transition: var(--transition);
+        }
+        
+        .service-card:hover .service-icon {
+            color: var(--accent);
+        }
+        
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+        
+        .service-card p {
+            color: var(--gray);
+        }
+        
+        /* Year-round Section */
+        .year-round {
+            padding: 100px 0;
+            background: var(--primary-lighter);
+        }
+        
+        .year-round-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+        
+        .year-round-text h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 25px;
+        }
+        
+        .year-round-text p {
+            margin-bottom: 20px;
+            color: var(--dark);
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+        
+        .benefits {
+            margin-top: 30px;
+        }
+        
+        .benefit-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+        
+        .benefit-icon {
+            font-size: 1.5rem;
+            color: var(--accent);
+            margin-right: 15px;
+            margin-top: 5px;
+        }
+        
+        .benefit-content h4 {
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+            color: var(--primary);
+        }
+        
+        .year-round-image {
+            position: relative;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .year-round-image img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        
+        /* Stats Section */
+        .stats {
+            padding: 80px 0;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: var(--white);
+            text-align: center;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+        
+        .stat-item {
+            padding: 30px;
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: var(--accent);
+        }
+        
+        .stat-text {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            padding: 100px 0;
+            background: var(--white);
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .testimonial-card {
+            background: var(--light);
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+        
+        .testimonial-card:before {
+            content: '"';
+            font-size: 5rem;
+            color: var(--primary-light);
+            opacity: 0.2;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            font-family: serif;
+        }
+        
+        .testimonial-text {
+            margin-bottom: 20px;
+            font-style: italic;
+            color: var(--dark);
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+        
+        .author-details h4 {
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+            color: var(--primary);
+        }
+        /* Contact Section */
+        .contact {
+            padding: 100px 0;
+            background: var(--primary-lighter);
+        }
+        
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+        
+        .contact-info h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 25px;
+        }
+        
+        .contact-details {
+            margin-top: 30px;
+        }
+        
+        .contact-details p {
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            font-size: 1.1rem;
+        }
+        
+        .contact-details i {
+            margin-right: 15px;
+            color: var(--primary);
+            font-size: 1.5rem;
+            width: 30px;
+        }
+        
+        .contact-form input,
+        .contact-form textarea,
+        .contact-form select {
+            width: 100%;
+            padding: 15px 20px;
+            margin-bottom: 20px;
+            border: 1px solid var(--light-gray);
+            border-radius: 8px;
+            font-size: 1rem;
+            font-family: 'Raleway', sans-serif;
+            transition: var(--transition);
+        }
+        
+        .contact-form input:focus,
+        .contact-form textarea:focus,
+        .contact-form select:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(26, 75, 140, 0.2);
+            outline: none;
+        }
+        
+        .contact-form textarea {
+            height: 180px;
+            resize: vertical;
+        }
+        
+        /* FAQ Section */
+        .faq {
+            padding: 100px 0;
+            background: var(--white);
+        }
+        
+        .accordion {
+            margin-top: 50px;
+        }
+        
+        .accordion-item {
+            margin-bottom: 20px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+        
+        .accordion-header {
+            background: var(--primary-lighter);
+            padding: 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: var(--transition);
+        }
+        
+        .accordion-header:hover {
+            background: var(--primary-light);
+            color: var(--white);
+        }
+        
+        .accordion-header h3 {
+            font-size: 1.2rem;
+            margin: 0;
+        }
+        
+        .accordion-content {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: var(--transition);
+            background: var(--white);
+        }
+        
+        .accordion-content.active {
+            padding: 20px;
+            max-height: 500px;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: var(--white);
+            padding: 70px 0 20px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        
+        .footer-section h3 {
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            color: var(--accent);
+        }
+        
+        .footer-section p, .footer-section li {
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+        
+        .footer-section ul {
+            list-style: none;
+        }
+        
+        .footer-section a {
+            color: var(--light-gray);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .footer-section a:hover {
+            color: var(--accent);
+        }
+        
+        .social-icons {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            font-size: 1.3rem;
+            transition: var(--transition);
+        }
+        
+        .social-icons a:hover {
+            background: var(--accent);
+            color: var(--primary);
+            transform: translateY(-5px);
+        }
+        
+        .copyright {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 25px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 1.05rem;
+        }
+        
+        /* WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 25px;
+            right: 25px;
+            background-color: #25d366;
+            color: var(--white);
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+            animation: pulse 2s infinite;
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 14px rgba(37, 211, 102, 0.4);
+            animation: none;
+        }
+        
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+            }
+            70% {
+                box-shadow: 0 4px 15px rgba(37, 211, 102, 0.5);
+            }
+            100% {
+                box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+            }
+        }
+        
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .animate {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+        
+        .animate.animated {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero h2 {
+                font-size: 2.5rem;
+            }
+            
+            .year-round-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .year-round-image {
+                order: -1;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul {
+                margin-top: 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 0 10px 10px;
+            }
+            
+            .hero h2 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .btn-container {
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .btn-outline {
+                margin-left: 0;
+            }
+            
+            .service-card {
+                padding: 25px 20px;
+            }
+            
+            .stat-number {
+                font-size: 2.5rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .logo h1 {
+                font-size: 1.7rem;
+            }
+            
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+            
+            .btn {
+                padding: 12px 30px;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- WhatsApp Float Button -->
+    <a href="https://api.whatsapp.com/send?phone=27826421251&text=Hello%20MASSIVE%20AIR,%20I%20would%20like%20to%20inquire%20about%20your%20services" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                   
+                    <img class="logo-icon" src="MassiveAirLogo.jpg" alt="Massive Air Logo">
+        
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#year-round">Climate Control</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Premium Climate Solutions For Every Season</h2>
+            <p>Experience year-round comfort with our premium air conditioning, electrical, and security solutions</p>
+            <div class="btn-container">
+               
+                <a href="tel:+27826421251" class="btn btn-primary"><i class="fas fa-phone"></i> Call Now</a>
+                <a href="https://wa.me/27826421251" class="btn btn-secondary"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+            </div>
+     
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Premium Services</h2>
+                <p>Comprehensive solutions for residential, commercial, and industrial clients</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card animate">
+                    <i class="fas fa-wind service-icon"></i>
+                    <h3>Air Conditioning</h3>
+                    <p>Professional installation, maintenance, and repair of all AC systems</p>
+                </div>
+                <div class="service-card animate">
+                    <i class="fas fa-broadcast-tower service-icon"></i>
+                    <h3>Intercom & Gate Monitor</h3>
+                    <p>Advanced security and communication systems for your property</p>
+                </div>
+                <div class="service-card animate">
+                    <i class="fas fa-video service-icon"></i>
+                    <h3>CCTV Installation</h3>
+                    <p>State-of-the-art surveillance systems for enhanced security</p>
+                </div>
+                <div class="service-card animate">
+                    <i class="fas fa-bolt service-icon"></i>
+                    <h3>House Wiring</h3>
+                    <p>Professional electrical wiring services for homes and businesses</p>
+                </div>
+                <div class="service-card animate">
+                    <i class="fas fa-snowflake service-icon"></i>
+                    <h3>Fridge Repair</h3>
+                    <p>Expert repair and maintenance services for refrigeration units</p>
+                </div>
+                <div class="service-card animate">
+                    <i class="fas fa-store service-icon"></i>
+                    <h3>Supply & Sales</h3>
+                    <p>Quality equipment and components for all your needs</p>
+                </div>
+                <div class="service-card animate">
+                    <i class="fas fa-shield-alt service-icon"></i>
+                    <h3>Electric Fence</h3>
+                    <p>Professional installation of security fencing systems</p>
+                </div>
+                <div class="service-card animate">
+                    <i class="fas fa-tools service-icon"></i>
+                    <h3>Maintenance & Gas Refill</h3>
+                    <p>Comprehensive maintenance services and gas refills for AC units</p>
+                </div>
+                <div class="service-card animate">
+                    <i class="fas fa-lock service-icon"></i>
+                    <h3>Door Finger Lock</h3>
+                    <p>Advanced biometric security solutions for access control</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Year-round Section -->
+    <section class="year-round" id="year-round">
+        <div class="container">
+                <div class="year-round-text">
+                    <h2>Year-Round Climate Comfort</h2>
+                    <p>Many people think air conditioning is only for cooling during hot summer months, but modern systems provide optimal comfort throughout the year.</p>
+                    
+                    <div class="benefits">
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-fire"></i>
+                            </div>
+                            <div class="benefit-content">
+                                <h4>Winter Heating</h4>
+                                <p>Many AC systems feature reverse cycle technology that provides efficient heating during colder months.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-tint"></i>
+                            </div>
+                            <div class="benefit-content">
+                                <h4>Humidity Control</h4>
+                                <p>AC systems regulate humidity levels, preventing mold growth and improving air quality year-round.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-wind"></i>
+                            </div>
+                            <div class="benefit-content">
+                                <h4>Air Filtration</h4>
+                                <p>Advanced filtration systems remove allergens, pollutants, and dust from your air in all seasons.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="year-round-image">
+                    <img src="https://images.unsplash.com/photo-1616832880690-b6a5f12c15c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1032&q=80" alt="Year-Round Climate Control">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item animate">
+                    <div class="stat-number" data-count="9">0</div>
+                    <div class="stat-text">Services Offered</div>
+                </div>
+                <div class="stat-item animate">
+                    <div class="stat-number" data-count="100">0</div>
+                    <div class="stat-text">% Satisfaction</div>
+                </div>
+                <div class="stat-item animate">
+                    <div class="stat-number" data-count="9">0</div>
+                    <div class="stat-text">Years Experience</div>
+                </div>
+                <div class="stat-item animate">
+                    <div class="stat-number" data-count="300">0</div>
+                    <div class="stat-text">Happy Clients</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Clients Say</h2>
+                <p>Don't just take our word for it - hear from our satisfied customers</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card animate">
+                    <div class="testimonial-text">
+                        "Top quality service. Very Convenient and reliable, they do professional and very reliable things. No empty promises here i tell you."
+                    </div>
+                    <div class="testimonial-author">
+                       
+                        <div class="author-details">
+                            <h4>Takalani Makhado</h4>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonials-grid">
+                <div class="testimonial-card animate">
+                    <div class="testimonial-text">
+                        "The best service with so much kindness was offered by Massive Air,. Trust me you won't regret, their service is of excellent"
+                    </div>
+                    
+                        <div class="author-details">
+                            <h4>Matamba Avhatakali</h4>
+                        </div>
+                    </div>
+                </div>
+                
+            
+                <div class="testimonial-card animate">
+                    <div class="testimonial-text">
+                        "▪️100% Black owned.✔️
+                        <p></p>
+▪️24/7 on call professional support team✔️ <p></p>
+▪️Best prices in town ✔️"
+                    </div>
+                    
+                        <div class="author-details">
+                            <h4>Aluwani Vincent Dzege</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Reach out to us for inquiries, quotes, or to schedule a service</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Get In Touch</h2>
+                    <div class="contact-details">
+                        <p><i class="fas fa-phone"></i> 082 642 1251 / 081 245 5356</p>
+                        <p><i class="fas fa-envelope"></i> maladzelondo@gmail.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Stand No.138 Maniini, Thohoyandou 0950</p>
+                        <p><i class="fas fa-id-badge"></i> REG NO: 2014/138020/07</p>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p>Get answers to common questions about our services</p>
+            </div>
+            
+            <div class="accordion">
+                <div class="accordion-item animate">
+                    <div class="accordion-header">
+                        <h3>Do air conditioners only work for cooling?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>No, modern air conditioning systems often include heat pump technology that allows them to provide heating during colder months. This makes them a year-round solution for maintaining comfortable indoor temperatures.</p>
+                    </div>
+                </div>
+                
+                <div class="accordion-item animate">
+                    <div class="accordion-header">
+                        <h3>How often should I service my air conditioner?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>We recommend servicing your air conditioning system at least once a year to ensure optimal performance. For systems that run constantly or in dusty environments, twice-yearly servicing may be beneficial.</p>
+                    </div>
+                </div>
+                
+                <div class="accordion-item animate">
+                    <div class="accordion-header">
+                        <h3>Can I install an air conditioner myself?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>While DIY installation might seem cost-effective, improper installation can lead to inefficient operation, higher energy bills, and potential damage to the unit. Professional installation ensures optimal performance and maintains warranty coverage.</p>
+                    </div>
+                </div>
+                
+                <div class="accordion-item animate">
+                    <div class="accordion-header">
+                        <h3>What areas do you serve?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>We proudly serve the Tzaneen, Louis Trichardt, and Thohoyandou districts, providing premium air conditioning, electrical, and security solutions to both residential and commercial clients.</p>
+                    </div>
+                </div>
+                
+                <div class="accordion-item animate">
+                    <div class="accordion-header">
+                        <h3>How long does installation typically take?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Installation time varies based on the type of system and complexity of the job. Standard residential AC installations typically take 4-8 hours, while more complex commercial systems may require 1-3 days.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MASSIVE AIR</h3>
+                    <p>A Division of Maladzelondo Pty Ltd</p>
+                    <p>Providing premium air and electrical solutions since 2014</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#year-round">Climate Control</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone"></i> 082 642 1251</p>
+                    <p><i class="fas fa-envelope"></i> maladzelondo@gmail.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Stand No.138 Maniini, Thohoyandou</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/Massiveair/"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 MASSIVE AIR. All Rights Reserved. | REG NO: 2014/138020/07</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+        
+        // Animation on scroll
+        function checkAnimation() {
+            const elements = document.querySelectorAll('.animate');
+            elements.forEach(element => {
+                const position = element.getBoundingClientRect();
+                if (position.top < window.innerHeight - 100) {
+                    element.classList.add('animated');
+                }
+            });
+            
+            // Animate stats counter
+            const stats = document.querySelectorAll('.stat-number');
+            stats.forEach(stat => {
+                const position = stat.getBoundingClientRect();
+                if (position.top < window.innerHeight && !stat.hasAttribute('data-animated')) {
+                    animateValue(stat, 0, parseInt(stat.getAttribute('data-count')), 2000);
+                    stat.setAttribute('data-animated', 'true');
+                }
+            });
+        }
+        
+        function animateValue(obj, start, end, duration) {
+            let startTimestamp = null;
+            const step = (timestamp) => {
+                if (!startTimestamp) startTimestamp = timestamp;
+                const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                obj.innerHTML = Math.floor(progress * (end - start) + start);
+                if (progress < 1) {
+                    window.requestAnimationFrame(step);
+                }
+            };
+            window.requestAnimationFrame(step);
+        }
+        
+        // Accordion functionality
+        const accordionHeaders = document.querySelectorAll('.accordion-header');
+        accordionHeaders.forEach(header => {
+            header.addEventListener('click', function() {
+                const content = this.nextElementSibling;
+                const icon = this.querySelector('i');
+                
+                // Toggle current item
+                content.classList.toggle('active');
+                
+                // Rotate icon
+                if (content.classList.contains('active')) {
+                    icon.style.transform = 'rotate(180deg)';
+                } else {
+                    icon.style.transform = 'rotate(0deg)';
+                }
+                
+                // Close other items
+                accordionHeaders.forEach(otherHeader => {
+                    if (otherHeader !== header) {
+                        const otherContent = otherHeader.nextElementSibling;
+                        const otherIcon = otherHeader.querySelector('i');
+                        otherContent.classList.remove('active');
+                        otherIcon.style.transform = 'rotate(0deg)';
+                    }
+                });
+            });
+        });
+        
+        // Form submission handling
+        const contactForm = document.getElementById('contact-form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Simple form validation
+                const formData = new FormData(contactForm);
+                let isValid = true;
+                
+                for (let [key, value] of formData.entries()) {
+                    if (!value.trim()) {
+                        isValid = false;
+                        alert(`Please fill in the ${key} field.`);
+                        break;
+                    }
+                }
+                
+                if (isValid) {
+                    // Here you would normally send the form data to Formspree
+                    // For demo purposes, we'll show an alert
+                    alert('Thank you for your message! We will contact you shortly.');
+                    contactForm.reset();
+                }
+            });
+        }
+        
+        window.addEventListener('scroll', checkAnimation);
+        window.addEventListener('load', checkAnimation);
+        
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
